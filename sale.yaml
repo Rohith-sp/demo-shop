@@ -1,0 +1,4 @@
+# Discount for each category, in percent.
+percent_off:
+  Electronics: 10
+  Footwear: 20
