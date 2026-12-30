@@ -5,7 +5,6 @@ import os
 from pathlib import Path
 
 import requests
-import yaml
 from dotenv import load_dotenv
 from flask import Flask, jsonify, render_template, request
 
@@ -14,10 +13,6 @@ load_dotenv()
 CURRENCY = os.getenv("CURRENCY", "INR")
 RATES_URL = os.getenv("RATES_URL", "https://api.frankfurter.dev/v1/latest")
 PRODUCTS = json.loads(Path(__file__).with_name("products.json").read_text(encoding="utf-8"))
-SALE = yaml.safe_load(Path(__file__).with_name("sale.yaml").read_text(encoding="utf-8"))
-for product in PRODUCTS:
-    percent_off = SALE["percent_off"].get(product["category"], 0)
-    product["price"] = round(product["price"] * (100 - percent_off) / 100)
 BY_ID = {p["id"]: p for p in PRODUCTS}
 MAX_QUANTITY = 20
 

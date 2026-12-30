@@ -24,11 +24,6 @@ def test_order_is_priced_on_the_server(client):
     assert reply.get_json()["total"] == 698
 
 
-def test_sale_price_is_applied(client):
-    shoes = client.get("/api/products?category=Footwear").get_json()[0]
-    assert shoes["price"] == 2239
-
-
 @pytest.mark.parametrize(
     "body", [{}, [], {"items": []}, {"items": [{"id": 99, "quantity": 1}]},
              {"items": [{"id": 1, "quantity": -1}]}, {"items": [{"id": [], "quantity": 1}]}],
