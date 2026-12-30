@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Demo Shop{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body data-currency="{{ currency }}">
+  <header>
+    <a class="logo" href="{{ url_for('home') }}">Demo Shop</a>
+    <a href="{{ url_for('cart') }}">Cart (<span id="cart-count">0</span>)</a>
+  </header>
+  <main>{% block content %}{% endblock %}</main>
+  <script src="{{ url_for('static', filename='cart.js') }}"></script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

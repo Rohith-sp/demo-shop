@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Cart | Demo Shop{% endblock %}
+{% block content %}
+<h1>Your cart</h1>
+<ul id="cart-items"></ul>
+<p id="cart-total" class="total"></p>
+<p id="converted" class="muted"></p>
+<button id="checkout" type="button">Place order</button>
+<p id="message" role="status"></p>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='checkout.js') }}"></script>{% endblock %}

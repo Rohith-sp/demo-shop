@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Everyday things, fairly priced</h1>
+<label>Category
+  <select id="category">
+    <option value="">All</option>
+    {% for name in categories %}<option>{{ name }}</option>{% endfor %}
+  </select>
+</label>
+<div id="products" class="grid" aria-live="polite"></div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='shop.js') }}"></script>{% endblock %}

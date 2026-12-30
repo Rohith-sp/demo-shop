@@ -1,0 +1,10 @@
+[
+  {"id": 1, "name": "Canvas backpack", "category": "Bags", "price": 1899, "icon": "🎒"},
+  {"id": 2, "name": "Steel water bottle", "category": "Kitchen", "price": 649, "icon": "🥤"},
+  {"id": 3, "name": "Wireless headphones", "category": "Electronics", "price": 3499, "icon": "🎧"},
+  {"id": 4, "name": "Desk lamp", "category": "Home", "price": 1299, "icon": "💡"},
+  {"id": 5, "name": "Running shoes", "category": "Footwear", "price": 2799, "icon": "👟"},
+  {"id": 6, "name": "Ceramic mug", "category": "Kitchen", "price": 349, "icon": "☕"},
+  {"id": 7, "name": "Mechanical keyboard", "category": "Electronics", "price": 4299, "icon": "⌨️"},
+  {"id": 8, "name": "Potted plant", "category": "Home", "price": 499, "icon": "🪴"}
+]
